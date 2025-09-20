@@ -1,0 +1,83 @@
+{
+  "upcomingCities": [
+    {
+      "name": "Seoul",
+      "country": "South Korea",
+      "coordinates": [126.9751, 37.5665],
+      "image": "../assets/images/Seol_lines2.png",
+      "description": "Espresso Systems invites you to come enjoy an Espresso martini while discovering what we’re brewing in the Ethereum L2 space.\n\nJoin us for a laid back happy hour to:\n- Chat with our co-founders\n- Hear the latest on Espresso’s vision\n- Enjoy drinks (on us!)"
+    },
+    {
+      "name": "Buenos Aires",
+      "country": "Argentina",
+      "coordinates": [-58.3816, -34.6037],
+      "image": "../assets/images/Buenos_lines2.png",
+      "description": "Espresso Systems invites you to come enjoy an Espresso martini while discovering what we’re brewing in the Ethereum L2 space.\n\nJoin us for a laid back happy hour to:\n- Chat with our co-founders\n- Hear the latest on Espresso’s vision\n- Enjoy drinks (on us!)"
+    }
+  ],
+  "pastCities": [
+    {
+      "name": "Denver",
+      "country": "USA",
+      "coordinates": [-104.9903, 39.7392],
+      "image": "../assets/images/Denver_lines.png",
+      "description": "Join Espresso as we brew a new event in Denver - Composability Day! We’ll have some incredible speakers, white-boarding sessions, and networking, all in the name of Making Ethereum Composable Again.",
+      "title": "Composability Day ETHDenver",
+      "calendar": "../assets/images/calandar3.png"
+    },
+    {
+      "name": "San Francisco",
+      "country": "USA",
+      "coordinates": [-122.4194, 37.7749],
+      "image": "../assets/images/SanFrancisco_lines.png",
+      "description": "We're gathering all the crypto folks in SF for an evening filled with great conversations, new connections, and plenty of crypto chatter. See you there!",
+      "title": "ETHGlobal SF Happy Hour SBC Editon",
+      "calendar": "../assets/images/calandar5.png"
+    },
+    {
+      "name": "New York",
+      "country": "USA",
+      "coordinates": [-74.006, 40.7128],
+      "image": "../assets/images/NewYork_lines1.png",
+      "description": "Espresso Systems invites you to come enjoy an Espresso martini while discovering what we’re brewing in the Ethereum L2 space.\n\nJoin us for a laid back happy hour to:\n- Chat with our co-founders\n- Hear the latest on Espresso’s vision\n- Enjoy drinks (on us!)",
+      "title": "Espresso Event",
+      "calendar": "../assets/images/calandar3.png"
+    },
+    {
+      "name": "Cannes",
+      "country": "France",
+      "coordinates": [7.0127, 43.5528],
+      "image": "../assets/images/Cannes_lines2.png",
+      "description": "Espresso Systems invites you to come enjoy an Espresso martini while discovering what we’re brewing in the Ethereum L2 space.\n\nJoin us for a laid back happy hour to:\n- Chat with our co-founders\n- Hear the latest on Espresso’s vision\n- Enjoy drinks (on us!)",
+      "title": "Espresso Event",
+      "calendar": "../assets/images/calandar3.png"
+    },
+    {
+      "name": "Bangkok",
+      "country": "Thailand",
+      "coordinates": [100.5018, 13.7563],
+      "image": "../assets/images/Bangkok_lines1.png",
+      "description": "Espresso Systems invites you to come enjoy an Espresso martini while discovering what we’re brewing in the Ethereum L2 space.\n\nJoin us for a laid back happy hour to:\n- Chat with our co-founders\n- Hear the latest on Espresso’s vision\n- Enjoy drinks (on us!)",
+      "title": "Espresso Event",
+      "calendar": "../assets/images/calandar3.png"
+    },
+    {
+      "name": "Brussels",
+      "country": "Belgium",
+      "coordinates": [4.3517, 50.8503],
+      "image": "../assets/images/Brusel_lines.png",
+      "description": "Join us for a packed, productive day of Sequencing & CAKE discussions! This event will have parallel talks and workshops, with a lunch break in the middle and happy hour at the end.",
+      "title": "Sequencing x CAKE day - ETHCC Brussels",
+      "calendar": "../assets/images/calandar4.png"
+    },
+    {
+      "name": "Berlin",
+      "country": "Germany",
+      "coordinates": [13.405, 52.52],
+      "image": "../assets/images/Berlin_lines.png",
+      "description": "Espresso Systems invites you to come enjoy an Espresso martini while discovering what we’re brewing in the Ethereum L2 space.\n\nJoin us for a laid back happy hour to:\n- Chat with our co-founders\n- Hear the latest on Espresso’s vision\n- Enjoy drinks (on us!)",
+      "title": "Espresso Event",
+      "calendar": "../assets/images/calandar3.png"
+    }
+  ]
+}

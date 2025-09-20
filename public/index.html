@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Map with Manual City Pins using D3.js</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="https://d3js.org/topojson.v3.min.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Oswald:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../src/css/style.css" />
+  </head>
+  <body>
+    <div id="map-container">
+      <svg id="map"></svg>
+      <img
+        id="logo"
+        src="../src/assets/images/espresso_events.png"
+        alt="Espresso Logo"
+        onerror="console.error('Помилка завантаження логотипу:', this.src)"
+      />
+    </div>
+    <div id="info-container">
+      <div id="info-content" class="city-info"></div>
+      <svg class="close-button" viewBox="0 0 24 24">
+        <path d="M6 6 L18 18 M6 18 L18 6" />
+      </svg>
+    </div>
+    <div class="tooltip" style="display: none"></div>
+    <div id="notch-rectangle">
+      <div id="toggle-button">
+        <div class="tab active" data-tab="upcoming">Upcoming</div>
+        <div class="tab inactive" data-tab="past">Past</div>
+      </div>
+    </div>
+
+    <script type="module" src="../src/js/main.js"></script>
+  </body>
+</html>
